@@ -7,18 +7,19 @@ With Steam open, run [launch.cmd](../../l4d2/game/launch.cmd) from the game fold
 ## Installation
 
 For the default installation under `%ProgramFiles(x86)%\Steam\steamapps\common\Left 4 Dead 2`,
-run [link.cmd](../../l4d2/link.cmd) once. It creates a symbolic link in the game folder pointing to
-`launch.cmd` in the repository. Edits take effect on the next launch.
+run [link.cmd](../../l4d2/link.cmd) once. It creates two symbolic links in the game folder.
+They point to `launch.cmd` and the entire `left4dead2\cfg\lega` directory in [l4d2/game](../../l4d2/game/).
 
-If `l4d2/game/left4dead2/cfg/private.cfg` exists, `link.cmd` also links it into the game's `left4dead2\cfg`
-folder. Git ignores this local file.
+For local settings, create `l4d2/game/left4dead2/cfg/lega/private.cfg`. Git ignores this file.
+The directory link covers new files automatically, so the profile picks up changes on its next load.
 
-Rerun `link.cmd` after adding `private.cfg` or moving the repository. It skips correct links and keeps
+Rerun `link.cmd` after moving the repository. It skips correct links and keeps
 each stale link in place until its replacement is ready. If Windows denies permission to create links,
 run `link.cmd` as administrator.
-If a regular file occupies a link path, the script stops. Move that file aside before retrying.
+If a regular file or directory occupies a link path, the script stops. Move it aside before retrying.
 
-For a standalone installation or another Steam library, copy `launch.cmd` beside `left4dead2.exe` instead.
+For a standalone installation or another Steam library, copy `launch.cmd` beside `left4dead2.exe`
+and the [lega directory](../../l4d2/game/left4dead2/cfg/lega/) into `left4dead2\cfg`.
 
 ## Why launch the game directly?
 
@@ -35,6 +36,11 @@ The flags travel with `launch.cmd`, so Steam's **Launch Options** field can stay
 The script preserves `-steam` from the game's [Windows launch configuration](https://steamdb.info/app/550/config/)
 and adds [`-novid` and `-lv`](https://help.steampowered.com/en/faqs/view/7D01-D2DD-D75E-2955)
 to skip the intro video and enable low violence mode.
+
+`+exec lega/profile.cfg` loads [profile.cfg](../../l4d2/game/left4dead2/cfg/lega/profile.cfg)
+without replacing the player's `autoexec.cfg`. The game's `cfg/valve.rc` runs `autoexec.cfg` before
+`stuffcmds` queues the `+` commands. Steam's **Play** button bypasses `launch.cmd`, so it does not
+pass `+exec` when Steam's launch options are empty.
 
 ## Desktop shortcut
 
