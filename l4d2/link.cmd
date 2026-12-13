@@ -4,6 +4,9 @@ set "game=%ProgramFiles(x86)%\Steam\steamapps\common\Left 4 Dead 2"
 set "privateConfig=left4dead2\cfg\private.cfg"
 
 call :link "launch.cmd" || exit /b 1
+call :link "left4dead2\cfg\autoexec.cfg" || exit /b 1
+call :link "left4dead2\cfg\default.cfg" || exit /b 1
+call :link "left4dead2\cfg\stock.cfg" || exit /b 1
 if exist "%~dp0game\%privateConfig%" call :link "%privateConfig%" || exit /b 1
 exit /b 0
 
