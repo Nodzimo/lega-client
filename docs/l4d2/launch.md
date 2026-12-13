@@ -10,9 +10,13 @@ For the default installation under `%ProgramFiles(x86)%\Steam\steamapps\common\L
 run [link.cmd](../../l4d2/link.cmd) once. It creates a symbolic link in the game folder pointing to
 `launch.cmd` in the repository. Edits take effect on the next launch.
 
-Rerun `link.cmd` after moving the repository. It skips correct links and keeps a stale link in place
-until its replacement is ready. If Windows denies permission to create links, run `link.cmd` as administrator.
-If the game folder already contains a regular `launch.cmd` file, move it aside before linking.
+If `l4d2/game/left4dead2/cfg/private.cfg` exists, `link.cmd` also links it into the game's `left4dead2\cfg`
+folder. Git ignores this local file.
+
+Rerun `link.cmd` after adding `private.cfg` or moving the repository. It skips correct links and keeps
+each stale link in place until its replacement is ready. If Windows denies permission to create links,
+run `link.cmd` as administrator.
+If a regular file occupies a link path, the script stops. Move that file aside before retrying.
 
 For a standalone installation or another Steam library, copy `launch.cmd` beside `left4dead2.exe` instead.
 
