@@ -9,6 +9,7 @@ Reloading the same file applies edits without discarding unrelated changes.
 Removing an override leaves its current value in memory. The game can save that value in
 `config.cfg` across launches. To restore the settings covered by the snapshot,
 run [default.cfg](../../l4d2/game/left4dead2/cfg/lega/default.cfg) before reloading the profile.
+Use [configuration recovery](recovery.md) to regenerate the files themselves.
 
 The reset uses [stock.cfg](../../l4d2/game/left4dead2/cfg/lega/stock.cfg), a clean first-launch
 `config.cfg` captured with Steam Cloud disabled. It covers menu changes that reversing the
@@ -43,11 +44,24 @@ so the profile also sets `mat_grain_scale_override` to remove it on reload.
 ## Frame pacing
 
 `engine_no_focus_sleep 0` removes the 50 ms idle delay to keep motion smooth while the game
-remains visible after Alt+Tab. This increases background load and leaves audio behavior unchanged.
+remains visible after Alt+Tab. This increases background load.
 [Ultimate Config](https://github.com/theletterjwithadot/Ultimate-Config-for-L4D2/blob/master/cfg/ultimateconfig/core/core_video.cfg#L65-L78)
 uses the same background setting, but importing its full preset would reinstate the 300 FPS cap.
 
-The launcher keeps the Windows DX9 renderer and default thread scheduling. A
+If FPS stays capped, check VSync and the driver's **Max Frame Rate**. NVIDIA has a separate
+[Background Application Max Frame Rate](https://www.nvidia.com/content/Control-Panel-Help/vLatest/en-us/mergedProjects/nv3d/Manage_3D_Settings_%28reference%29.htm)
+that can still throttle an unfocused game. On hybrid systems, check
+[GPU Engine in Task Manager](https://www.dell.com/support/kbdoc/en-us/000190229/how-to-set-nvidia-video-as-the-default-with-computers-that-have-integrated-and-discrete-video-cards)
+for `left4dead2.exe` before comparing renderers.
+
+The profile keeps DX9 on Windows. A [Radeon RX 6800 comparison](https://www.youtube.com/watch?v=6zTk2qQX_ME)
+favored DX9 in quiet scenes and a modified DXVK setup during hordes. That result cannot predict
+the effect of [
+`-vulkan` with the bundled renderer](https://steamcommunity.com/games/L4D2/announcements/detail/4625740823862061052).
+A [GeForce report](https://github.com/doitsujin/dxvk/issues/5705) describes intermittent stutter
+with DXVK on Windows. Its cause remains unclear.
+
+Thread scheduling stays with the game and Windows. A
 [community comparison](https://www.reddit.com/r/l4d2/comments/vmhq82/left_4_dead_2_performance_guide_2022/)
 found higher average FPS but lower 1% lows when adding `-threads 8` and `-UseAllAvailableCores`
 to `-high`. Compare both metrics on the
@@ -64,19 +78,44 @@ Enabling it here would need evidence of a benefit in L4D2.
 [Raw input](https://learn.microsoft.com/en-us/windows/win32/api/winuser/ns-winuser-rawmouse#remarks)
 bypasses Windows pointer speed. The game can still apply its own filtering and acceleration.
 
-The game's `keyboardmouse.res` maps **Mouse Acceleration → Enabled** to
-[`m_customaccel 3`](https://convars.l4d2node.org/#:~:text=m_customaccel) and exposes
-`m_customaccel_exponent` from `1.00` to `1.40`. In
-[Valve's Source SDK formula](https://github.com/ValveSoftware/source-sdk-2013/blob/80092f45d567dd680e798f1f9245e719f5fe2155/src/game/client/in_mouse.cpp#L415-L491),
-`1.00` gives a constant multiplier even with acceleration enabled. Above `1.00`, a faster
-swipe turns farther over the same distance.
+**Mouse Acceleration** switches [`m_customaccel`](https://convars.l4d2node.org/#:~:text=m_customaccel)
+between `0` (off) and `3` (on). In `keyboardmouse.res`, **Acceleration Amount** adjusts
+`m_customaccel_exponent` from `1.00` to `1.40` in steps of `0.01`.
+In [Valve's Source SDK formula](https://github.com/ValveSoftware/source-sdk-2013/blob/80092f45d567dd680e798f1f9245e719f5fe2155/src/game/client/in_mouse.cpp#L415-L491),
+mode `3` at `1.00` gives a constant multiplier even with acceleration enabled. Above `1.00`,
+a faster swipe turns farther over the same distance.
 
-## Audio and multiplayer
+The console also exposes modes `1` and `2`. Mode `1` adds a movement-dependent amount to base
+sensitivity. `m_customaccel_scale` controls the gain and `m_customaccel_max` caps the result (`0` leaves it uncapped).
+Mode `2` also scales the horizontal and vertical axes by `m_yaw` and `m_pitch`.
 
-- Music gain combines both sliders (`0.05 × 0.50 = 2.5%`). `voice_scale` controls incoming
-  speech. Microphone boost and transmit volume are separate input controls.
+## Audio
+
+Music gain combines both sliders (`0.05 × 0.50 = 2.5%`). `voice_scale` controls incoming speech. **Microphone
+Sensitivity** sets the Open Mic activation threshold (`voice_threshold`).
+The audio menu
+handles [transmit volume and microphone boost](https://github.com/ValveSoftware/source-sdk-2013/blob/80092f45d567dd680e798f1f9245e719f5fe2155/src/public/ivoicetweak.h#L15-L23)
+separately from received voice volume.
+
+`engine_no_focus_sleep` does not keep audio playing after Alt+Tab. The stock L4D2 client
+lacks the [`snd_mute_losefocus` switch](https://github.com/ValveSoftware/Source-1-Games/issues/7374)
+available in other Source games.
+
+## Crosshair and color blindness
+
+Keep [`cl_colorblind`](https://convars.l4d2node.org/#:~:text=cl_colorblind) at `0` for custom RGB. **Crosshair Only**
+(`1`) gives Survivors a high-contrast black-and-white crosshair. **Enabled** (`2`) also changes the health bar palette
+and
+[player outlines](https://media.gdcvault.com/gdc2019/presentations/Solving%20An%20Invisible%20Problem-Colour-Blindness.pdf#page=49).
+
+## Multiplayer
+
+- **Spectating Free Look** (`spec_allowroaming`) adds a free camera to the views available
+  while dead or
+  spectating. [Jump cycles the views](https://steamcommunity.com/app/550/discussions/0/3728450372144988440/).
+  The server can restrict camera modes for dead players through
+  [`mp_forcecamera`](https://convars.l4d2node.org/#:~:text=mp_forcecamera).
 - [Gore Low](https://steamcommunity.com/sharedfiles/filedetails/?id=2871491680) disables client
   wounds. [`-lv` makes bodies disappear quickly](https://steamcommunity.com/app/550/discussions/0/3484123157251198756/).
   The menu reports only the wound setting.
 - Reconnect after changing the download filter. Spray transfers also depend on server settings.
-  Free look works where the game mode permits it.

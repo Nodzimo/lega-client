@@ -6,7 +6,8 @@ The [L4D2 game directory](l4d2/game/) mirrors the root of a Left 4 Dead 2 instal
 ## Left 4 Dead 2
 
 - [Windows launcher](docs/l4d2/launch.md) covers installation, symbolic links and startup order.
-- [Client profile](docs/l4d2/profile.md) explains the settings, reset behavior and reference files.
+- [Client profile](docs/l4d2/profile.md) explains the settings and in-game reset.
+- [Configuration recovery](docs/l4d2/recovery.md) covers a clean first launch and reference checks.
 
 ### Editing CFG files
 
