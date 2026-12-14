@@ -3,6 +3,27 @@
 Lega Client maintains portable game configurations, scripts and client-side modifications.
 The [L4D2 game directory](l4d2/game/) mirrors the root of a Left 4 Dead 2 installation.
 
+## Left 4 Dead 2
+
+- [Windows launcher](docs/l4d2/launch.md) covers installation, symbolic links and startup order.
+- [Client profile](docs/l4d2/profile.md) explains the settings, reset behavior and reference files.
+
+### Editing CFG files
+
+- Keep launch options in `launch.cmd`, the display preset in `video.txt` and deliberate CFG overrides
+  and binds in [profile.cfg](l4d2/game/left4dead2/cfg/lega/profile.cfg). The game owns `config.cfg`.
+  Resolve `exec` paths from `left4dead2/cfg/`, including the `lega/` prefix.
+- Check engine defaults with `help <name>` in the client console and stock binds in
+  [stock.cfg](l4d2/game/left4dead2/cfg/lega/stock.cfg). Keep that first-launch snapshot intact.
+- Comment settings as `// def <engine default>, <menu label>, <selected value>`. Use the exact English
+  label or a short description for console-only settings. Append a note only when it explains behavior.
+  For binds, use `// def <stock binding>, <action>`.
+- Check both reload and reset when changing an override or toggle. Add a correction to
+  [default.cfg](l4d2/game/left4dead2/cfg/lega/default.cfg) only if `stock.cfg` omits the variable
+  or differs from its engine default. Review the [engine reference](l4d2/reference/engine-defaults.txt)
+  and [reset table](docs/l4d2/profile.md#reload-and-reset) together when corrections change.
+- Save CFG files as UTF-8 without a BOM. Use straight quotes and decimal points.
+
 ## Documentation
 
 - Preserve technical decisions, their constraints and rationale.

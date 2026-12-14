@@ -6,20 +6,31 @@ With Steam open, run [launch.cmd](../../l4d2/game/launch.cmd) from the game fold
 
 ## Installation
 
+Close the game. Before the first run of `link.cmd`, move the game's existing `left4dead2\cfg\video.txt`
+aside. The script stops at a regular file or directory and leaves it in place.
 For the default installation under `%ProgramFiles(x86)%\Steam\steamapps\common\Left 4 Dead 2`,
-run [link.cmd](../../l4d2/link.cmd) once. It creates two symbolic links in the game folder.
-They point to `launch.cmd` and the entire `left4dead2\cfg\lega` directory in [l4d2/game](../../l4d2/game/).
+run [link.cmd](../../l4d2/link.cmd) once. It links three paths in the game folder to their
+counterparts in [l4d2/game](../../l4d2/game/).
 
-For local settings, create `l4d2/game/left4dead2/cfg/lega/private.cfg`. Git ignores this file.
-The directory link covers new files automatically, so the profile picks up changes on its next load.
+- `launch.cmd` runs beside `left4dead2.exe`.
+- `left4dead2\cfg\lega` keeps the entire profile together. New CFG files need no additional links.
+- `left4dead2\cfg\video.txt` stays at the [path the game reads and writes](profile.md#video-settings).
 
-Rerun `link.cmd` after moving the repository. It skips correct links and keeps
-each stale link in place until its replacement is ready. If Windows denies permission to create links,
-run `link.cmd` as administrator.
-If a regular file or directory occupies a link path, the script stops. Move it aside before retrying.
+Rerun `link.cmd` after moving the repository. It skips correct links and keeps each stale link
+in place until its replacement is ready. If Windows denies permission to create links, run
+`link.cmd` as administrator.
 
-For a standalone installation or another Steam library, copy `launch.cmd` beside `left4dead2.exe`
-and the [lega directory](../../l4d2/game/left4dead2/cfg/lega/) into `left4dead2\cfg`.
+For a standalone copy or another Steam library, copy the same three paths into the game folder,
+preserving the directory structure. Copies need updating when the repository changes.
+
+## Local settings
+
+The profile runs `exec lega/private.cfg` on every load. Keep local settings such as the RCON password
+in `l4d2/game/left4dead2/cfg/lega/private.cfg`. [Git ignores this file](../../.gitignore).
+With a standalone copy, create it in the installed `lega` directory.
+
+Keep [Steam Cloud](https://partner.steamgames.com/doc/features/cloud) disabled for L4D2 to prevent
+an older saved configuration from syncing back before the profile loads.
 
 ## Why launch the game directly?
 
@@ -37,10 +48,13 @@ The script preserves `-steam` from the game's [Windows launch configuration](htt
 and adds [`-novid` and `-lv`](https://help.steampowered.com/en/faqs/view/7D01-D2DD-D75E-2955)
 to skip the intro video and enable low violence mode.
 
-`+exec lega/profile.cfg` loads [profile.cfg](../../l4d2/game/left4dead2/cfg/lega/profile.cfg)
-without replacing the player's `autoexec.cfg`. The game's `cfg/valve.rc` runs `autoexec.cfg` before
-`stuffcmds` queues the `+` commands. Steam's **Play** button bypasses `launch.cmd`, so it does not
-pass `+exec` when Steam's launch options are empty.
+`+exec lega/profile.cfg` loads the [client profile](profile.md) without taking over `cfg/autoexec.cfg`.
+The game's `cfg/valve.rc` runs `autoexec.cfg` before `stuffcmds` queues the `+` commands.
+Steam's **Play** button bypasses `launch.cmd`, so it does not pass `+exec` when Steam's launch
+options are empty.
+
+To check startup, query `fps_max` in the console before pressing **F8**. The profile sets it to `0`.
+Saved binds can survive a restart even when the profile never ran.
 
 ## Desktop shortcut
 
