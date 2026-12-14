@@ -20,8 +20,9 @@ The [L4D2 game directory](l4d2/game/) mirrors the root of a Left 4 Dead 2 instal
   For binds, use `// def <stock binding>, <action>`.
 - Check both reload and reset when changing an override or toggle. Add a correction to
   [default.cfg](l4d2/game/left4dead2/cfg/lega/default.cfg) only if `stock.cfg` omits the variable
-  or differs from its engine default. Review the [engine reference](l4d2/reference/engine-defaults.txt)
-  and [reset table](docs/l4d2/profile.md#reload-and-reset) together when corrections change.
+  or differs from its [engine default](l4d2/reference/engine-defaults.txt).
+- When rebinding [profile reload](docs/l4d2/profile.md#reload-and-reset), update `profile.cfg`
+  and `default.cfg` together.
 - Save CFG files as UTF-8 without a BOM. Use straight quotes and decimal points.
 
 ## Documentation
@@ -29,4 +30,5 @@ The [L4D2 game directory](l4d2/game/) mirrors the root of a Left 4 Dead 2 instal
 - Preserve technical decisions, their constraints and rationale.
 - Retain alternatives and evidence when they explain a decision or establish a limitation.
 - Keep each fact in one authoritative place.
+- Leave key assignments and self-explanatory commands in CFG files. Document non-obvious behavior.
 - Verify documentation against the implementation and supporting sources.

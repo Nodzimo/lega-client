@@ -53,8 +53,9 @@ The game's `cfg/valve.rc` runs `autoexec.cfg` before `stuffcmds` queues the `+` 
 Steam's **Play** button bypasses `launch.cmd`, so it does not pass `+exec` when Steam's launch
 options are empty.
 
-To check startup, query `fps_max` in the console before pressing **F8**. The profile sets it to `0`.
-Saved binds can survive a restart even when the profile never ran.
+Saved binds can survive a restart even when the profile never ran. To check startup, query
+`fps_max` in the console before reloading the profile and compare it with
+[profile.cfg](../../l4d2/game/left4dead2/cfg/lega/profile.cfg).
 
 ## Desktop shortcut
 
