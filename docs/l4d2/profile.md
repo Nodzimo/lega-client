@@ -23,8 +23,11 @@ Clearing binds leaves the [RCON password](launch.md#local-settings) in memory.
 
 First launch records the detected speaker layout (`windows_speaker_config 7`) and omits
 `fps_max` and `cl_showfps`. The reset uses the [engine defaults](../../l4d2/reference/engine-defaults.txt)
-for these exceptions. The game [archives `net_graph`](https://convars.l4d2node.org/#:~:text=net_graph%20cl),
-so the snapshot already covers it.
+for these exceptions.
+
+The game [archives `net_graph`](https://convars.l4d2node.org/#:~:text=net_graph%20cl),
+so the snapshot already restores `0` (hidden). Use `1` to monitor FPS and ping.
+Mode `2` adds a graph of packet payloads, and `3` adds a legend for the color-coded data types.
 
 ## Video settings
 

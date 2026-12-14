@@ -37,8 +37,9 @@ This leaves Workshop subscriptions and remote Cloud data intact.
   [stock.cfg](../../l4d2/game/left4dead2/cfg/lega/stock.cfg) preserves the first `config.cfg`
   byte for byte. Compare [video defaults](profile.md#video-settings) on matching hardware,
   allowing for Git line endings.
-- **Engine defaults.** After capture, run `help <name>` in the client console. Use `def.`
-  when shown and the current value otherwise. Compare numbers by value. Pin the
+- **Engine defaults.** After saving both snapshots, relaunch without the profile and run
+  `help <name>` in the [developer console](https://help.steampowered.com/en/faqs/view/4700-D10E-26BE-DDDD).
+  Use `def.` when shown and the current value otherwise. Compare numbers by value. Pin the
   [reference](../../l4d2/reference/engine-defaults.txt) to `PatchVersion` in `left4dead2\steam.inf`
   and `buildid` in `appmanifest_550.acf`.
 
