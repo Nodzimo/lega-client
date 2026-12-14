@@ -4,6 +4,7 @@ set "game=%ProgramFiles(x86)%\Steam\steamapps\common\Left 4 Dead 2"
 
 call :link "launch.cmd" || exit /b 1
 call :link "left4dead2\cfg\lega" /d || exit /b 1
+call :link "left4dead2\cfg\video.txt" || exit /b 1
 exit /b 0
 
 :link
