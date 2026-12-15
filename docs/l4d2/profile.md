@@ -18,7 +18,8 @@ profile's overrides would miss. The bundled `config_default.cfg` mainly restores
 and resets only a subset of variables.
 
 The snapshot clears all binds with `unbindall`, restores stock bindings and disables the console.
-`default.cfg` restores the reload shortcut afterward so the profile remains accessible.
+`default.cfg` then loads the same [reload binding](../../l4d2/game/left4dead2/cfg/lega/binds/reload.cfg)
+as `profile.cfg` so the shortcut still works with the console disabled.
 Clearing binds leaves the [RCON password](launch.md#local-settings) in memory.
 
 First launch records the detected speaker layout (`windows_speaker_config 7`) and omits
@@ -42,7 +43,8 @@ The game saves MSAA Off as `mat_antialias 1` with `mat_aaquality 0` and shows au
 `mat_queue_mode -1` as Multicore Rendering Enabled.
 
 The reset leaves `video.txt` and launch options intact. It restores film grain in memory,
-so the profile also sets `mat_grain_scale_override` to remove it on reload.
+so [settings/video.cfg](../../l4d2/game/left4dead2/cfg/lega/settings/video.cfg) sets
+`mat_grain_scale_override` to remove it on reload.
 
 ## Frame pacing
 

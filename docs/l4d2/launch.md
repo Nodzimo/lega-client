@@ -54,8 +54,8 @@ Steam's **Play** button bypasses `launch.cmd`, so it does not pass `+exec` when 
 options are empty.
 
 Saved binds can survive a restart even when the profile never ran. To check startup, query
-`fps_max` in the console before reloading the profile and compare it with
-[profile.cfg](../../l4d2/game/left4dead2/cfg/lega/profile.cfg).
+`fps_max` in the console before reloading the profile and compare it with the value in
+[settings/performance.cfg](../../l4d2/game/left4dead2/cfg/lega/settings/performance.cfg).
 
 ## Desktop shortcut
 

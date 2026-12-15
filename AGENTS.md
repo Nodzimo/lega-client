@@ -11,9 +11,11 @@ The [L4D2 game directory](l4d2/game/) mirrors the root of a Left 4 Dead 2 instal
 
 ### Editing CFG files
 
-- Keep launch options in `launch.cmd`, the display preset in `video.txt` and deliberate CFG overrides
-  and binds in [profile.cfg](l4d2/game/left4dead2/cfg/lega/profile.cfg). The game owns `config.cfg`.
-  Resolve `exec` paths from `left4dead2/cfg/`, including the `lega/` prefix.
+- Keep launch options in `launch.cmd` and the display preset in `video.txt`. The game owns `config.cfg`.
+- Group overrides by topic in [settings/](l4d2/game/left4dead2/cfg/lega/settings/) and put key
+  bindings in [binds/](l4d2/game/left4dead2/cfg/lega/binds/). Load new files from
+  [profile.cfg](l4d2/game/left4dead2/cfg/lega/profile.cfg). Resolve `exec` paths from
+  `left4dead2/cfg/`, including the `lega/` prefix.
 - Check engine defaults with `help <name>` in the client console and stock binds in
   [stock.cfg](l4d2/game/left4dead2/cfg/lega/stock.cfg). Keep that first-launch snapshot intact.
 - Comment settings as `// def <engine default>, <menu label>, <selected value>`. Use the exact English
@@ -22,8 +24,8 @@ The [L4D2 game directory](l4d2/game/) mirrors the root of a Left 4 Dead 2 instal
 - Check both reload and reset when changing an override or toggle. Add a correction to
   [default.cfg](l4d2/game/left4dead2/cfg/lega/default.cfg) only if `stock.cfg` omits the variable
   or differs from its [engine default](l4d2/reference/engine-defaults.txt).
-- When rebinding [profile reload](docs/l4d2/profile.md#reload-and-reset), update `profile.cfg`
-  and `default.cfg` together.
+- Define each custom binding once. Change the [profile reload](docs/l4d2/profile.md#reload-and-reset)
+  shortcut in [binds/reload.cfg](l4d2/game/left4dead2/cfg/lega/binds/reload.cfg).
 - Save CFG files as UTF-8 without a BOM. Use straight quotes and decimal points.
 
 ## Documentation
