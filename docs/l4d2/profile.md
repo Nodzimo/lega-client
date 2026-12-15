@@ -53,7 +53,9 @@ remains visible after Alt+Tab. This increases background load.
 [Ultimate Config](https://github.com/theletterjwithadot/Ultimate-Config-for-L4D2/blob/master/cfg/ultimateconfig/core/core_video.cfg#L65-L78)
 uses the same background setting, but importing its full preset would reinstate the 300 FPS cap.
 
-If FPS stays capped, check VSync and the driver's **Max Frame Rate**. NVIDIA has a separate
+[`fps_max 0`](https://steamcommunity.com/sharedfiles/filedetails/?id=2871590291) disables the
+engine's frame rate limit. If FPS stays capped, check VSync and the driver's **Max Frame Rate**.
+NVIDIA has a separate
 [Background Application Max Frame Rate](https://www.nvidia.com/content/Control-Panel-Help/vLatest/en-us/mergedProjects/nv3d/Manage_3D_Settings_%28reference%29.htm)
 that can still throttle an unfocused game. On hybrid systems, check
 [GPU Engine in Task Manager](https://www.dell.com/support/kbdoc/en-us/000190229/how-to-set-nvidia-video-as-the-default-with-computers-that-have-integrated-and-discrete-video-cards)
