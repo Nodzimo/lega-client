@@ -20,7 +20,7 @@ The [L4D2 game directory](l4d2/game/) mirrors the root of a Left 4 Dead 2 instal
   [stock.cfg](l4d2/game/left4dead2/cfg/lega/stock.cfg). Keep that first-launch snapshot intact.
 - Comment settings as `// def <engine default>, <menu label>, <selected value>`. Use the exact English
   label or a short description for console-only settings. Append a note only when it explains behavior.
-  For binds, use `// def <stock binding>, <action>`.
+  For binds, use `// def <stock binding>, <action>`. Align inline comments with spaces.
 - Check both reload and reset when changing an override or toggle. Add a correction to
   [default.cfg](l4d2/game/left4dead2/cfg/lega/default.cfg) only if `stock.cfg` omits the variable
   or differs from its [engine default](l4d2/reference/engine-defaults.txt).
