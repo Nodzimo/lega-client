@@ -1,8 +1,15 @@
-# JetBrains IDE files and shared project dictionary
+# Shared WebStorm dictionary and inspection settings
 /.idea/*
 !/.idea/dictionaries/
 /.idea/dictionaries/*
 !/.idea/dictionaries/project.xml
+!/.idea/inspectionProfiles/
+/.idea/inspectionProfiles/*
+!/.idea/inspectionProfiles/Project_Default.xml
+!/.idea/inspectionProfiles/profiles_settings.xml
+!/.idea/scopes/
+/.idea/scopes/*
+!/.idea/scopes/Backups.xml
 
 # Private L4D2 settings
 /l4d2/game/left4dead2/cfg/lega/private.cfg

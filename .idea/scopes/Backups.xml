@@ -1,0 +1,3 @@
+<component name="DependencyValidationManager">
+    <scope name="Backups" pattern="file:.local-context/l4d2//*"/>
+</component>
