@@ -55,7 +55,7 @@ options are empty.
 
 Saved binds can survive a restart even when the profile never ran. To check startup, query
 `fps_max` in the console before reloading the profile and compare it with the value in
-[settings/performance.cfg](../../l4d2/game/left4dead2/cfg/lega/settings/performance.cfg).
+[settings/video.cfg](../../l4d2/game/left4dead2/cfg/lega/settings/video.cfg).
 
 ## Desktop shortcut
 

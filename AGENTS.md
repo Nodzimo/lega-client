@@ -12,10 +12,10 @@ The [L4D2 game directory](l4d2/game/) mirrors the root of a Left 4 Dead 2 instal
 ### Editing CFG files
 
 - Keep launch options in `launch.cmd` and the display preset in `video.txt`. The game owns `config.cfg`.
-- Group overrides by topic in [settings/](l4d2/game/left4dead2/cfg/lega/settings/) and put key
-  bindings in [binds/](l4d2/game/left4dead2/cfg/lega/binds/). Load new files from
-  [profile.cfg](l4d2/game/left4dead2/cfg/lega/profile.cfg). Resolve `exec` paths from
-  `left4dead2/cfg/`, including the `lega/` prefix.
+- Group overrides by topic in [settings/](l4d2/game/left4dead2/cfg/lega/settings/). Use `general.cfg`
+  when no existing topic fits. Put key bindings in [binds/](l4d2/game/left4dead2/cfg/lega/binds/).
+- Keep [profile.cfg](l4d2/game/left4dead2/cfg/lega/profile.cfg) limited to `exec` commands.
+  Resolve `exec` paths from `left4dead2/cfg/`, including the `lega/` prefix.
 - Check engine defaults with `help <name>` in the client console and stock binds in
   [stock.cfg](l4d2/game/left4dead2/cfg/lega/stock.cfg). Keep that first-launch snapshot intact.
 - Comment settings as `// def <engine default>, <menu label>, <selected value>`. Use the exact English
