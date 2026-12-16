@@ -66,6 +66,7 @@
             <w>inverty</w>
             <w>invnext</w>
             <w>invprev</w>
+            <w>jointeam</w>
             <w>lastinv</w>
             <w>logbans</w>
             <w>logflush</w>
@@ -103,6 +104,7 @@
             <w>numsamplesvisible</w>
             <w>observercrosshair</w>
             <w>onefile</w>
+            <w>openserverbrowser</w>
             <w>orthoheight</w>
             <w>orthowidth</w>
             <w>pitchquality</w>
@@ -125,6 +127,7 @@
             <w>sidesensitivity</w>
             <w>sidethreshold</w>
             <w>skyname</w>
+            <w>smartlook</w>
             <w>snapto</w>
             <w>specaccelerate</w>
             <w>specnoclip</w>

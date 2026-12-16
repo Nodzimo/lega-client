@@ -30,6 +30,38 @@ The game [archives `net_graph`](https://convars.l4d2node.org/#:~:text=net_graph%
 so the snapshot already restores `0` (hidden). Use `1` to monitor FPS and ping.
 Mode `2` adds a graph of packet payloads, and `3` adds a legend for the color-coded data types.
 
+## Key bindings
+
+Keep the number row bound to `slot1` through `slot10`. In paginated
+[SourceMod radio menus](https://wiki.alliedmods.net/Menu_API_(SourceMod)#Menus),
+`6` and `7` can select items. [Rebinding `8`, `9` or `0`](https://left4vendetta.com/help/#bind-fix)
+can disable **Previous**, **Next** or **Exit**, respectively.
+
+`bind` accepts one key. For a
+[held modifier](https://steamcommunity.com/sharedfiles/filedetails/?id=2703909082#8397223),
+keep the target key bound to one alias. Use the modifier's `+` alias to
+[switch the action](https://steamcommunity.com/app/550/discussions/0/3367027831303946919/#c3367027831303953367)
+on press. Restore the base action on release (`-`) and on profile load.
+This keeps temporary bindings out of `config.cfg`.
+
+### Survivor slots
+
+The
+map's [survivor set](https://github.com/SilvDev/Left4DHooks/blob/main/sourcemod/scripting/include/left4dhooks.inc#L622-L636)
+determines which character occupies each [slot](https://steamcommunity.com/app/550/discussions/0/3819659084195141213/).
+The HUD shows the local player separately, so portrait order is unreliable for identifying slots.
+
+| Slot ID | L4D1    | L4D2     |
+|---------|---------|----------|
+| 0       | Bill    | Nick     |
+| 1       | Zoey    | Rochelle |
+| 2       | Louis   | Coach    |
+| 3       | Francis | Ellis    |
+
+In [`jointeam 2 <name>`](https://steamcommunity.com/app/550/discussions/0/1729827777340637922/),
+`2` selects the Survivor team. [Go idle](https://steamcommunity.com/sharedfiles/filedetails/?id=2681204023)
+before requesting an available bot by name.
+
 ## Video settings
 
 [video.txt](../../l4d2/game/left4dead2/cfg/video.txt) holds the active preset. It stays writable
