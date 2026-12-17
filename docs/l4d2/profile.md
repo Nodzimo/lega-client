@@ -153,10 +153,19 @@ available in other Source games.
 
 ### Voice chat
 
-In the client console, `voice_show_mute` lists each player's number and mute status.
-Numbers can change as players join or leave. Use the current number for `N` in
-`voice_mute N` or `voice_unmute N`.
+[`voice_spatialize`](https://convars.l4d2node.org/#:~:text=voice_spatialize%20cl) requests
+directional voice chat. Compare `0` and `1` in stereo. With a teammate speaking on your left,
+turn 180° and listen for their voice to shift to the right.
+
+Run `voice_show_mute` in the client console to see player numbers and mute status.
+Use the current number for `N` in `voice_mute N` or `voice_unmute N`. Numbers can change
+as players join or leave.
+
+In Windows build `26770911`, `matchmaking.dll` stores mutes in memory by
+[player ID](https://github.com/alliedmodders/hl2sdk/blob/l4d2/public/matchmaking/imatchvoice.h#L14-L32).
 [Mutes persist across maps in the same lobby](https://steamcommunity.com/sharedfiles/filedetails/?id=609108162#:~:text=This%20will%20persist).
+The [client voice ban manager](https://github.com/ValveSoftware/source-sdk-2013/blob/master/src/game/shared/voice_banmgr.cpp#L14-L16)
+writes `voice_ban.dt` separately. After restarting the game, check `voice_show_mute` again.
 
 `voice_unmute all` unmutes everyone currently connected.
 [`voice_reset_mutelist`](https://convars.l4d2node.org/#:~:text=voice_reset_mutelist) clears
