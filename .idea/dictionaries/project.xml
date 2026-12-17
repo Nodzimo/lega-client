@@ -122,6 +122,7 @@
             <w>showlook</w>
             <w>showmoveto</w>
             <w>showpluginmessages</w>
+            <w>showpos</w>
             <w>showscores</w>
             <w>showunlock</w>
             <w>sidesensitivity</w>
@@ -146,6 +147,7 @@
             <w>throttlebias</w>
             <w>throttlespoof</w>
             <w>toggleconsole</w>
+            <w>togglescores</w>
             <w>turnhack</w>
             <w>unbindall</w>
             <w>unlockedchapters</w>

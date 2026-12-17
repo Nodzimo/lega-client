@@ -24,11 +24,14 @@ Clearing binds leaves the [RCON password](launch.md#local-settings) in memory.
 
 First launch records the detected speaker layout (`windows_speaker_config 7`) and omits
 `fps_max` and `cl_showfps`. The reset uses the [engine defaults](../../l4d2/reference/engine-defaults.txt)
-for these exceptions.
+for these exceptions. It also clears the position overlay because the snapshot omits
+[`cl_showpos`](https://convars.l4d2node.org/#:~:text=cl_showpos%20cl).
 
 The game [archives `net_graph`](https://convars.l4d2node.org/#:~:text=net_graph%20cl),
 so the snapshot already restores `0` (hidden). Use `1` to monitor FPS and ping.
 Mode `2` adds a graph of packet payloads, and `3` adds a legend for the color-coded data types.
+[`net_graphpos`](https://steamcommunity.com/sharedfiles/filedetails/?id=945332738#:~:text=net_graphpos)
+positions the graph along the bottom edge. Use `1` for right, `2` for center and `3` for left.
 
 ## Key bindings
 
@@ -135,6 +138,14 @@ Sensitivity** sets the Open Mic activation threshold (`voice_threshold`).
 The audio menu
 handles [transmit volume and microphone boost](https://github.com/ValveSoftware/source-sdk-2013/blob/80092f45d567dd680e798f1f9245e719f5fe2155/src/public/ivoicetweak.h#L15-L23)
 separately from received voice volume.
+
+The binding toggles [`closecaption`](https://convars.l4d2node.org/#:~:text=closecaption%20eng)
+to show or hide captions. It preserves the [`cc_subtitles`](https://convars.l4d2node.org/#:~:text=cc_subtitles%20cl)
+setting for **Subtitles Only** (`1`, dialogue) or **Full Captions** (`0`, dialogue and sound effects).
+
+If [audio distorts after a map change](https://steamcommunity.com/app/550/discussions/0/4891437254537121357/),
+[`snd_restart`](https://convars.l4d2node.org/#:~:text=snd_restart%20eng) restarts the client's
+audio system without disconnecting. The game may pause briefly.
 
 `engine_no_focus_sleep` does not keep audio playing after Alt+Tab. The stock L4D2 client
 lacks the [`snd_mute_losefocus` switch](https://github.com/ValveSoftware/Source-1-Games/issues/7374)
