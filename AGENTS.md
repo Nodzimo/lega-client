@@ -16,6 +16,8 @@ The [L4D2 game directory](l4d2/game/) mirrors the root of a Left 4 Dead 2 instal
   when no existing topic fits. Put key bindings in [binds/](l4d2/game/left4dead2/cfg/lega/binds/).
 - Keep [profile.cfg](l4d2/game/left4dead2/cfg/lega/profile.cfg) limited to `exec` commands.
   Resolve `exec` paths from `left4dead2/cfg/`, including the `lega/` prefix.
+- Alphabetize independent variables and `exec` paths within each group. Keep prerequisites first
+  and preserve the key groups in `keyboard.cfg`.
 - Check engine defaults with `help <name>` in the client console and stock binds in
   [stock.cfg](l4d2/game/left4dead2/cfg/lega/stock.cfg). Keep that first-launch snapshot intact.
 - Use `// <engine default> | <English menu label> = <selected value>` for menu settings and
@@ -32,8 +34,6 @@ The [L4D2 game directory](l4d2/game/) mirrors the root of a Left 4 Dead 2 instal
 
 ## Documentation
 
-- Preserve technical decisions, their constraints and rationale.
-- Retain alternatives and evidence when they explain a decision or establish a limitation.
-- Keep each fact in one authoritative place.
-- Leave key assignments and self-explanatory commands in CFG files. Document non-obvious behavior.
-- Verify documentation against the implementation and supporting sources.
+Leave key assignments and self-explanatory commands in CFG files. Explain non-obvious client behavior
+in the relevant guide. Check the explanation against the configuration and its sources. Keep the
+reason for each decision and any evidence or alternatives that explain its limits.

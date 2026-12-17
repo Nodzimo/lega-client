@@ -151,6 +151,17 @@ audio system without disconnecting. The game may pause briefly.
 lacks the [`snd_mute_losefocus` switch](https://github.com/ValveSoftware/Source-1-Games/issues/7374)
 available in other Source games.
 
+### Voice chat
+
+In the client console, `voice_show_mute` lists each player's number and mute status.
+Numbers can change as players join or leave. Use the current number for `N` in
+`voice_mute N` or `voice_unmute N`.
+[Mutes persist across maps in the same lobby](https://steamcommunity.com/sharedfiles/filedetails/?id=609108162#:~:text=This%20will%20persist).
+
+`voice_unmute all` unmutes everyone currently connected.
+[`voice_reset_mutelist`](https://convars.l4d2node.org/#:~:text=voice_reset_mutelist) clears
+the entire mute list, including players who have left.
+
 ## Crosshair and color blindness
 
 Keep [`cl_colorblind`](https://convars.l4d2node.org/#:~:text=cl_colorblind) at `0` for custom RGB. **Crosshair Only**

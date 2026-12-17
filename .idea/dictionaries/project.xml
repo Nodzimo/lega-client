@@ -30,6 +30,7 @@
             <w>chasedistancestep</w>
             <w>chooseteam</w>
             <w>classautokill</w>
+            <w>cleardecals</w>
             <w>closecaption</w>
             <w>cmdrate</w>
             <w>customaccel</w>
@@ -114,9 +115,11 @@
             <w>pvsskipanimation</w>
             <w>radeon</w>
             <w>ragdoll</w>
+            <w>ragdolls</w>
             <w>rawinput</w>
             <w>rcon</w>
             <w>rumblescale</w>
+            <w>showconsole</w>
             <w>showfps</w>
             <w>showhelp</w>
             <w>showlook</w>
