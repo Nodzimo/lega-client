@@ -1,0 +1,616 @@
+name	dump_default	game_default	game_min	game_max	game_version	dump_metadata
+adsp_debug	0	-	-	-	-	archive
+bone_decode_cache_enabled	-	0	-	-	-	-
+bug_submitter_override	""	-	-	-	-	archive
+c_maxdistance	200	-	-	-	-	clientdll archive
+c_maxpitch	90	-	-	-	-	clientdll archive
+c_maxyaw	135	-	-	-	-	clientdll archive
+c_mindistance	30	-	-	-	-	clientdll archive
+c_minpitch	0	-	-	-	-	clientdll archive
+c_minyaw	-135	-	-	-	-	clientdll archive
+c_orthoheight	100	-	-	-	-	clientdll archive
+c_orthowidth	100	-	-	-	-	clientdll archive
+c_thirdpersonshoulder	false	-	-	-	-	clientdll archive
+c_thirdpersonshoulderaimdist	120	-	-	-	-	clientdll archive
+c_thirdpersonshoulderdist	40	-	-	-	-	clientdll archive
+c_thirdpersonshoulderheight	5	-	-	-	-	clientdll archive
+c_thirdpersonshoulderoffset	20	-	-	-	-	clientdll archive
+cachedvalue_count_partybrowser	0	-	-	-	-	clientdll hidden archive
+cachedvalue_count_teammates	0	-	-	-	-	clientdll hidden archive
+cam_collision	1	-	-	-	-	clientdll archive
+cam_idealdelta	4	-	-	-	-	clientdll archive
+cam_idealdist	150	-	-	-	-	clientdll archive
+cam_ideallag	4	-	-	-	-	clientdll archive
+cam_idealpitch	0	-	-	-	-	clientdll archive
+cam_idealyaw	0	-	-	-	-	clientdll archive
+cam_snapto	false	-	-	-	-	clientdll archive
+cc_delay_time	0.25	-	-	-	-	clientdll archive
+cc_lang	""	-	-	-	-	clientdll archive
+cc_linger_time	1	-	-	-	-	clientdll archive
+cc_spectator_only	false	-	-	-	-	clientdll archive
+cc_subtitles	false	-	-	-	-	clientdll archive
+cc_vr_caption_speed	1	-	-	-	-	min: 0, max: 2, clientdll archive
+cc_vr_font_size	1	-	-	-	-	min: 0, max: 2, clientdll archive
+cc_vr_width	1	-	-	-	-	min: 0, max: 2, clientdll archive
+cl_allow_animated_avatars	true	-	-	-	-	clientdll archive release
+cl_auto_cursor_scale	true	-	-	-	-	archive
+cl_autohelp	true	-	-	-	-	clientdll archive userinfo
+cl_buymenu_ct_nextround_high	5000	-	-	-	-	clientdll archive per_user release
+cl_buymenu_ct_nextround_low	1400	-	-	-	-	clientdll archive per_user release
+cl_buymenu_t_nextround_high	5000	-	-	-	-	clientdll archive per_user release
+cl_buymenu_t_nextround_low	1400	-	-	-	-	clientdll archive per_user release
+cl_buywheel_donate_key	0	-	-	-	-	clientdll archive per_user release
+cl_buywheel_nonumberpurchasing	false	-	-	-	-	clientdll archive per_user release
+cl_color	0	-	-	-	-	min: 0, max: 4, clientdll archive userinfo
+cl_crosshair_drawoutline	1	-	-	-	-	min: 0, max: 2, clientdll archive per_user
+cl_crosshair_dynamic_maxdist_splitratio	1	-	-	-	-	min: 0, max: 1, clientdll archive per_user
+cl_crosshair_dynamic_splitalpha_innermod	0	-	-	-	-	min: 0, max: 1, clientdll archive per_user
+cl_crosshair_dynamic_splitalpha_outermod	1	-	-	-	-	min: 0.3, max: 1, clientdll archive per_user
+cl_crosshair_dynamic_splitdist	3	-	-	-	-	min: 0, max: 127, clientdll archive per_user
+cl_crosshair_dynamic_spread_limit	255	-	-	-	-	min: 0, max: 255, clientdll archive per_user
+cl_crosshair_friendly_warning	1	-	-	-	-	min: 0, max: 1, clientdll archive release
+cl_crosshair_gap	4	-	-	-	-	min: -3840, max: 3840, clientdll archive per_user
+cl_crosshair_length	8	-	-	-	-	min: 0, max: 255, clientdll archive per_user
+cl_crosshair_recoil	true	-	-	-	-	clientdll archive per_user
+cl_crosshair_screen_height	1080	-	-	-	-	min: 240, clientdll hidden archive per_user
+cl_crosshair_sniper_width	1	-	-	-	-	clientdll archive per_user
+cl_crosshair_t	false	-	-	-	-	clientdll archive per_user
+cl_crosshair_thickness	2	-	-	-	-	min: 0, max: 32, clientdll archive per_user
+cl_crosshairalpha	200	-	-	-	-	min: 0, max: 255, clientdll hidden archive per_user
+cl_crosshaircolor_a	255	-	-	-	-	min: 0, max: 255, clientdll archive per_user
+cl_crosshaircolor_b	0	-	-	-	-	min: 0, max: 255, clientdll archive per_user
+cl_crosshaircolor_g	255	-	-	-	-	min: 0, max: 255, clientdll archive per_user
+cl_crosshaircolor_r	0	-	-	-	-	min: 0, max: 255, clientdll archive per_user
+cl_crosshairdot	false	-	-	-	-	clientdll archive per_user
+cl_crosshairoutline_a	255	-	-	-	-	min: 0, max: 255, clientdll archive per_user
+cl_crosshairoutline_b	0	-	-	-	-	min: 0, max: 255, clientdll archive per_user
+cl_crosshairoutline_g	0	-	-	-	-	min: 0, max: 255, clientdll archive per_user
+cl_crosshairoutline_r	0	-	-	-	-	min: 0, max: 255, clientdll archive per_user
+cl_crosshairsize	3.9	-	-	-	-	clientdll hidden archive per_user
+cl_crosshairstyle	7	-	-	-	-	min: 0, max: 9, clientdll archive per_user
+cl_crosshairthickness	0.6	-	-	-	-	clientdll hidden archive per_user
+cl_cursor_scale	1	-	-	-	-	archive
+cl_deathcampanel_position_dynamic	1	-	-	-	-	clientdll archive
+cl_debounce_zoom	true	-	-	-	-	clientdll archive userinfo per_user
+cl_disable_round_end_report	false	-	-	-	-	clientdll archive release
+cl_disconnect_soundevent	"core.stop_all_soundevents"	StopSoundEvents.StopAllExceptMusic	-	-	-	developmentonly defensive
+cl_disconnect_voice_fade	2	-1.0	-	-	-	developmentonly defensive
+cl_dm_buyrandomweapons	true	-	-	-	-	clientdll archive release
+cl_embedded_stream_audio_volume	0	-	-	-	-	min: 0, max: 100, clientdll hidden archive
+cl_embedded_stream_audio_volume_xmaster	true	-	-	-	-	clientdll hidden archive
+cl_enable_party_voice	true	-	-	-	-	clientdll archive release
+cl_ent_pivot_size	20	-	-	-	-	clientdll archive cheat
+cl_ent_text_flags_active	-1	-	-	-	-	clientdll archive cheat
+cl_force_spec_hud_color_to_team	true	-	-	-	-	clientdll archive
+cl_graphics_driver_warning_dont_show_again	false	-	-	-	-	clientdll archive release
+cl_grenadecrosshair_decoy	true	-	-	-	-	clientdll archive per_user
+cl_grenadecrosshair_explosive	true	-	-	-	-	clientdll archive per_user
+cl_grenadecrosshair_fire	true	-	-	-	-	clientdll archive per_user
+cl_grenadecrosshair_flash	true	-	-	-	-	clientdll archive per_user
+cl_grenadecrosshair_keepusercrosshair	true	-	-	-	-	clientdll archive per_user
+cl_grenadecrosshair_smoke	true	-	-	-	-	clientdll archive per_user
+cl_grenadecrosshairdelay_decoy	2	-	-	-	-	min: 0, max: 5, clientdll archive per_user
+cl_grenadecrosshairdelay_explosive	2	-	-	-	-	min: 0, max: 5, clientdll archive per_user
+cl_grenadecrosshairdelay_fire	2	-	-	-	-	min: 0, max: 5, clientdll archive per_user
+cl_grenadecrosshairdelay_flash	2	-	-	-	-	min: 0, max: 5, clientdll archive per_user
+cl_grenadecrosshairdelay_smoke	2	-	-	-	-	min: 0, max: 5, clientdll archive per_user
+cl_hide_avatar_images	0	-	-	-	-	clientdll archive
+cl_hud_color	0	-	-	-	-	clientdll archive release
+cl_hud_radar_background_alpha	0.627	-	-	-	-	min: 0, max: 1, clientdll archive release
+cl_hud_radar_blur_background	true	-	-	-	-	clientdll archive release
+cl_hud_radar_map_additive	true	-	-	-	-	clientdll archive release
+cl_hud_radar_scale	1	-	-	-	-	min: 0.8, max: 1.3, clientdll archive release
+cl_hud_telemetry_frametime_poor	100	-	-	-	-	min: 1, max: 100, clientdll archive release
+cl_hud_telemetry_frametime_show	1	-	-	-	-	clientdll archive release
+cl_hud_telemetry_net_detailed	0	-	-	-	-	clientdll archive release
+cl_hud_telemetry_net_misdelivery_poor	2	-	-	-	-	clientdll archive release
+cl_hud_telemetry_net_misdelivery_show	1	-	-	-	-	clientdll archive release
+cl_hud_telemetry_net_quality_graph_show	0	-	-	-	-	clientdll archive release
+cl_hud_telemetry_ping_poor	100	-	-	-	-	clientdll archive release
+cl_hud_telemetry_ping_show	1	-	-	-	-	clientdll archive release
+cl_hud_telemetry_serverrecvmargin_graph_show	0	-	-	-	-	clientdll archive release
+cl_import_csgo_config	true	-	-	-	-	clientdll archive release
+cl_interp_ag2_for_non_ag2_entities	true	0	-	-	-	developmentonly clientdll
+cl_interp_ratio	2	0	-	-	-	min: 0, max: 19, clientdll userinfo
+cl_interpolate_report	false	-	-	-	-	clientdll archive
+cl_inv_volatile_limits	"0:0"	-	-	-	-	clientdll archive
+cl_inventory_radial_immediate_select	true	-	-	-	-	clientdll archive per_user
+cl_inventory_radial_tap_to_cycle	true	-	-	-	-	clientdll archive per_user
+cl_inventory_saved_filter2	"all"	-	-	-	-	clientdll archive release
+cl_inventory_saved_sort2	"inv_sort_age"	-	-	-	-	clientdll archive release
+cl_invites_only_friends	false	-	-	-	-	clientdll archive release
+cl_invites_only_mainmenu	false	-	-	-	-	clientdll archive release
+cl_ironsight_dot_scale	1	-	-	-	-	min: 0.1, max: 2, clientdll archive per_user
+cl_ironsight_usecrosshaircolor	false	-	-	-	-	clientdll archive per_user
+cl_itemimages_dynamically_generated	2	-	-	-	-	clientdll archive release
+cl_joystick_enabled	true	0	-	-	-	archive
+cl_latch_report	false	-	-	-	-	clientdll archive
+cl_loadout_saved_sort	"inv_sort_age"	-	-	-	-	clientdll archive release
+cl_low_latency_vsync_recommendation_dont_show_again	false	-	-	-	-	clientdll archive release
+cl_major_store_watch_list	""	-	-	-	-	clientdll archive
+cl_mute_all_but_friends_and_party	0	-	-	-	-	clientdll archive
+cl_mute_enemy_team	false	-	-	-	-	clientdll archive
+cl_net_buffer_ticks	0	-	-	-	-	min: 0, max: 2, clientdll archive release
+cl_new_user_phase	0	-	-	-	-	clientdll archive release
+cl_obs_interp_enable	true	-	-	-	-	clientdll archive
+cl_obs_interp_speed	1	-	-	-	-	min: 0.25, max: 2.5, clientdll archive
+cl_observed_bot_crosshair	2	-	-	-	-	clientdll archive release
+cl_ping_fade_deadzone	60	-	-	-	-	clientdll archive release
+cl_ping_fade_distance	300	-	-	-	-	clientdll archive release
+cl_player_ping_mute	0	-	-	-	-	clientdll archive release
+cl_predict_body_shot_fx	false	-	-	-	-	clientdll archive release
+cl_predict_head_shot_fx	false	-	-	-	-	clientdll archive release
+cl_predict_kill_ragdolls	true	-	-	-	-	clientdll archive release
+cl_prefer_lefthanded	false	-	-	-	-	clientdll archive userinfo per_user
+cl_promoted_settings_acknowledged	"0:0"	-	-	-	-	clientdll archive
+cl_quickinventory_filename	"radial_quickinventory.txt"	-	-	-	-	clientdll archive release
+cl_quickinventory_lastinv	true	-	-	-	-	clientdll archive release
+cl_quickinventory_line_update_speed	65	-	-	-	-	clientdll archive release
+cl_radar_always_centered	true	-	-	-	-	clientdll archive release
+cl_radar_icon_scale_min	0.6	-	-	-	-	min: 0.4, max: 1.25, clientdll archive release
+cl_radar_rotate	true	-	-	-	-	clientdll archive release
+cl_radar_scale	0.7	-	-	-	-	min: 0.25, max: 1, clientdll archive release
+cl_radar_scale_alternate	1	-	-	-	-	min: 0.25, max: 1, clientdll archive release
+cl_radar_scale_dynamic	false	-	-	-	-	clientdll archive release
+cl_radar_show_all_players_when_spectating	true	-	-	-	-	clientdll archive release
+cl_radar_square_always	false	-	-	-	-	clientdll archive release
+cl_radar_square_when_spectating	true	-	-	-	-	clientdll archive release
+cl_radar_square_with_scoreboard	true	-	-	-	-	clientdll archive release
+cl_radial_radio_tab_0_text_1	"#Chatwheel_quiet"	-	-	-	-	clientdll archive release
+cl_radial_radio_tab_0_text_2	"#Chatwheel_requestecoround"	-	-	-	-	clientdll archive release
+cl_radial_radio_tab_0_text_3	"#Chatwheel_bplan"	-	-	-	-	clientdll archive release
+cl_radial_radio_tab_0_text_4	"#Chatwheel_requestweapon"	-	-	-	-	clientdll archive release
+cl_radial_radio_tab_0_text_5	"#Chatwheel_midplan"	-	-	-	-	clientdll archive release
+cl_radial_radio_tab_0_text_6	"#Chatwheel_droppedbomb"	-	-	-	-	clientdll archive release
+cl_radial_radio_tab_0_text_7	"#Chatwheel_aplan"	-	-	-	-	clientdll archive release
+cl_radial_radio_tab_0_text_8	"#Chatwheel_requestspend"	-	-	-	-	clientdll archive release
+cl_radial_radio_tab_1_text_1	"#Chatwheel_bombcarrierspotted"	-	-	-	-	clientdll archive release
+cl_radial_radio_tab_1_text_2	"#Chatwheel_requestecoround"	-	-	-	-	clientdll archive release
+cl_radial_radio_tab_1_text_3	"#Chatwheel_multipleenemieshere"	-	-	-	-	clientdll archive release
+cl_radial_radio_tab_1_text_4	"#Chatwheel_requestweapon"	-	-	-	-	clientdll archive release
+cl_radial_radio_tab_1_text_5	"#Chatwheel_rotatetome"	-	-	-	-	clientdll archive release
+cl_radial_radio_tab_1_text_6	"#Chatwheel_ihavethebomb"	-	-	-	-	clientdll archive release
+cl_radial_radio_tab_1_text_7	"#Chatwheel_oneenemyhere"	-	-	-	-	clientdll archive release
+cl_radial_radio_tab_1_text_8	"#Chatwheel_requestspend"	-	-	-	-	clientdll archive release
+cl_radial_radio_tab_2_text_1	"#Chatwheel_bombcarrierspotted"	-	-	-	-	clientdll archive release
+cl_radial_radio_tab_2_text_2	"#Chatwheel_requestecoround"	-	-	-	-	clientdll archive release
+cl_radial_radio_tab_2_text_3	"#Chatwheel_multipleenemieshere"	-	-	-	-	clientdll archive release
+cl_radial_radio_tab_2_text_4	"#Chatwheel_requestweapon"	-	-	-	-	clientdll archive release
+cl_radial_radio_tab_2_text_5	"#Chatwheel_rotatetome"	-	-	-	-	clientdll archive release
+cl_radial_radio_tab_2_text_6	"#Chatwheel_ihavethebomb"	-	-	-	-	clientdll archive release
+cl_radial_radio_tab_2_text_7	"#Chatwheel_oneenemyhere"	-	-	-	-	clientdll archive release
+cl_radial_radio_tab_2_text_8	"#Chatwheel_requestspend"	-	-	-	-	clientdll archive release
+cl_radial_radio_tap_to_ping	true	-	-	-	-	clientdll archive release
+cl_radial_radio_version_reset	2	-	-	-	-	clientdll archive release
+cl_radialmenu_deadzone_size_joystick	0.17	-	-	-	-	min: 0, max: 1, clientdll archive release
+cl_ragdoll_limit	20	-	-	-	-	clientdll archive
+cl_redemption_reset_timestamp	"0"	-	-	-	-	clientdll archive release
+cl_refresh_rate_recommendation_dont_show_again	false	-	-	-	-	clientdll archive release
+cl_sanitize_player_names	false	-	-	-	-	clientdll archive
+cl_scoreboard_mouse_enable_binding	"+attack2"	-	-	-	-	clientdll archive
+cl_scoreboard_survivors_always_on	false	-	-	-	-	clientdll archive release
+cl_show_clan_in_death_notice	true	-	-	-	-	clientdll archive release
+cl_show_equipped_character_for_player_avatars	false	-	-	-	-	clientdll archive
+cl_show_observer_crosshair	2	-	-	-	-	clientdll archive release
+cl_showloadout	true	-	-	-	-	clientdll archive per_user
+cl_silencer_mode	0	-	-	-	-	clientdll archive userinfo per_user
+cl_sniper_auto_rezoom	true	-	-	-	-	clientdll archive userinfo per_user
+cl_sniper_delay_unscope	false	-	-	-	-	clientdll archive release
+cl_sniper_show_inaccuracy	true	-	-	-	-	clientdll archive release
+cl_teamcounter_playercount_instead_of_avatars	false	-	-	-	-	clientdll archive release
+cl_teamid_overhead_colors_show	true	-	-	-	-	clientdll archive release
+cl_teamid_overhead_fade_near_crosshair	0.5	-	-	-	-	clientdll archive release
+cl_teamid_overhead_mode	3	-	-	-	-	clientdll archive release
+cl_teammate_colors_show	1	-	-	-	-	clientdll archive release
+cl_timeout	30	-	-	-	-	archive
+cl_use_last_selected_weapon_slot_position	false	-	-	-	-	clientdll archive release
+cl_use_opens_buy_menu	false	-	-	-	-	clientdll archive userinfo per_user
+cl_versus_intro	true	-	-	-	-	clientdll archive release
+cl_vrr_recommendation_dont_show_again	false	-	-	-	-	clientdll archive release
+cl_weapon_selection_rarity_color	false	-	-	-	-	clientdll archive release
+cl_weapon_stealth_reload_toggle	false	-	-	-	-	clientdll archive userinfo per_user
+closecaption	false	-	-	-	-	clientdll archive userinfo per_user
+commentary	false	-	-	-	-	gamedll archive
+compositematerial_showdebugwindow	false	-	-	-	-	developmentonly clientdll archive replicated cheat menubar_item
+con_enable	false	-	-	-	-	archive per_user
+cq_buffer_bloat_msecs_max	150	64	-	-	-	replicated release
+crosshair	true	-	-	-	-	clientdll archive per_user
+cs2_bomb_damage_showdebugwindow	false	-	-	-	-	developmentonly clientdll archive replicated cheat menubar_item
+csgo_map_preview_scale	0	-	-	-	-	clientdll archive
+csm_slope_scale_db_override	-	3	-	-	-	-
+debugoverlay_text_scale	1	-	-	-	-	archive cheat
+demo_flush	false	-	-	-	-	archive
+demo_max_consecutive_skip_packets	100	2500	-	-	-	developmentonly defensive
+dsp_volume	0.8	-	-	-	-	archive demo
+enable_boneflex	true	-	-	-	-	clientdll archive
+engine_no_focus_sleep	20	-	-	-	-	archive
+ent_pivot_size	20	-	-	-	-	gamedll archive cheat
+ent_text_flags_active	-1	-	-	-	-	gamedll archive cheat
+eom_local_player_defeat_anim_enabled	true	-	-	-	-	clientdll archive release
+fov_desired	75	-	-	-	-	min: 1, max: 135, clientdll archive userinfo
+fps_max	120	400	-	-	-	archive release
+fps_max_tools	120	-	-	-	-	archive
+fps_max_ui	0	200	-	-	2	archive
+func_break_max_pieces	15	-	-	-	-	gamedll archive replicated
+hud_fastswitch	0	-	-	-	-	clientdll archive
+hud_scaling	1	-	-	-	-	min: 0.9, max: 1.1, clientdll archive
+hud_showtargetid	true	-	-	-	-	clientdll archive per_user
+imgui_debug_draw_dashboard_toggle_pause	false	-	-	-	-	developmentonly gamedll clientdll archive replicated cheat menubar_item
+imgui_debug_draw_dashboard_window	false	-	-	-	-	developmentonly gamedll clientdll archive replicated cheat menubar_item
+imgui_default_font_size	20	-	-	-	-	archive cheat
+imgui_domain	2	-	-	-	-	developmentonly gamedll clientdll archive replicated cheat
+imgui_ent_text_enable	true	-	-	-	-	developmentonly gamedll clientdll archive replicated cheat menubar_item
+imgui_show_bullets	false	-	-	-	-	developmentonly gamedll clientdll archive replicated cheat menubar_item
+imgui_show_cs2_worldmodel	false	-	-	-	-	developmentonly gamedll clientdll archive replicated cheat menubar_item
+imgui_show_grenades_window	false	-	-	-	-	developmentonly gamedll clientdll archive replicated cheat menubar_item
+inferno_scorch_decals	-	0	-	-	-	-
+input_button_code_is_scan_code	-	1	-	-	-	-
+input_button_code_is_scan_code_scd	true	1	-	-	-	archive per_user
+input_filter_relative_analog_inputs	false	-	-	-	-	clientdll archive
+joy_advanced	false	-	-	-	-	clientdll archive
+joy_advaxisr	0	-	-	-	-	clientdll archive
+joy_advaxisu	0	-	-	-	-	clientdll archive
+joy_advaxisv	0	-	-	-	-	clientdll archive
+joy_advaxisx	0	-	-	-	-	clientdll archive
+joy_advaxisy	0	-	-	-	-	clientdll archive
+joy_advaxisz	0	-	-	-	-	clientdll archive
+joy_axisbutton_threshold	0.3	-	-	-	-	archive
+joy_axisr_deadzone	0.15	-	-	-	-	archive per_user
+joy_axisr_relative	false	-	-	-	-	archive per_user
+joy_axisu_deadzone	0.15	-	-	-	-	archive per_user
+joy_axisu_relative	false	-	-	-	-	archive per_user
+joy_axisv_deadzone	0.15	-	-	-	-	archive per_user
+joy_axisv_relative	false	-	-	-	-	archive per_user
+joy_axisx_deadzone	0.15	-	-	-	-	archive per_user
+joy_axisx_relative	false	-	-	-	-	archive per_user
+joy_axisy_deadzone	0.15	-	-	-	-	archive per_user
+joy_axisy_relative	false	-	-	-	-	archive per_user
+joy_axisz_deadzone	0.15	-	-	-	-	archive per_user
+joy_axisz_relative	false	-	-	-	-	archive per_user
+joy_circle_correct_mode	1	-	-	-	-	clientdll archive per_user
+joy_circle_correct_mode_vehicle	2	-	-	-	-	clientdll archive per_user
+joy_display_input	false	-	-	-	-	clientdll archive
+joy_forward_sensitivity	1	-	-	-	-	clientdll archive per_user
+joy_movement_stick	false	-	-	-	-	clientdll archive per_user
+joy_name	"joystick"	-	-	-	-	clientdll archive
+joy_pitch_sensitivity	3	-	-	-	-	clientdll archive per_user
+joy_pitchsensitivity	1	-	-	-	-	clientdll archive per_user
+joy_response_look	0	-	-	-	-	clientdll archive per_user
+joy_response_move	9	-	-	-	-	clientdll archive per_user
+joy_side_sensitivity	1	-	-	-	-	clientdll archive per_user
+joy_sidesensitivity	1	-	-	-	-	clientdll archive
+joy_yaw_sensitivity	3	-	-	-	-	clientdll archive per_user
+joy_yawsensitivity	-1	-	-	-	-	clientdll archive per_user
+joystick	false	-	-	-	-	clientdll archive
+key_bind_version	0	-	-	-	-	clientdll hidden archive release
+lb_cubemap_normalization_max	32	1	-	-	-	developmentonly defensive
+lb_low_quality_shader_fade_region_rescale	0	0.5	-	-	-	developmentonly cheat
+lobby_default_privacy_bits2	"1"	-	-	-	-	clientdll archive release
+lockMoveControllerRet	false	-	-	-	-	clientdll archive
+m_pitch	0.022	-	-	-	-	clientdll archive userinfo per_user
+m_yaw	0.022	-	-	-	-	clientdll archive userinfo per_user
+mapoverview_icon_scale	1	-	-	-	-	min: 0.5, max: 3, clientdll archive release
+mm_csgo_community_search_players_min	3	-	-	-	-	archive release
+mm_dedicated_search_maxping	150	-	-	-	-	min: 25, max: 350, archive
+model_default_preview_sequence_name	""	-	-	-	-	gamedll clientdll archive replicated
+mouse_inverty	false	-	-	-	-	clientdll archive userinfo
+mouse_pitchyaw_sensitivity	-	3	-	-	-	-
+name	"unnamed"	-	-	-	-	archive per_user
+nav_gen_agent_radius_buffer	0.5	0.75	-	-	-	gamedll cheat
+nav_gen_jump_connection_min_overlap_ratio	1	0.1	-	-	-	gamedll cheat
+nav_path_fixup_climb_up_segments	false	1	-	-	-	gamedll cheat
+net_limit_sv_message_process_time_ms_drop_burst	300	200	-	-	-	release
+net_limit_sv_message_process_time_ms_drop_rate_per_sec	500	256	-	-	-	release
+net_limit_sv_message_process_time_ms_warn_burst	50	20	-	-	-	release
+net_limit_sv_message_process_time_ms_warn_rate_per_sec	150	128	-	-	-	release
+net_limit_sv_recv_chan_buffer_messages	1000	500	-	-	-	release
+net_limit_sv_recv_chan_msgs_per_frame	500	250	-	-	-	release
+net_limit_sv_recv_max_frame_size_kb	64	40	-	-	-	release
+net_limit_sv_recvbuffer_kb	128	128	-	-	-	release
+net_limit_sv_recvbuffer_msg	100	100	-	-	-	release
+net_message_size_enforce	1	2	-	-	-	release
+option_duck_method	false	-	-	-	-	clientdll archive userinfo per_user
+option_speed_method	false	-	-	-	-	clientdll archive userinfo per_user
+panorama_classes_oscillation_warning	-	0	-	-	-	-
+panorama_classes_perf_warning_threshold_ms	-	0.75	-	-	-	-
+panorama_console_position_and_size	""	-	-	-	-	clientdll hidden archive
+panorama_debug_overlay_opacity	0.25	-	-	-	-	hidden archive
+panorama_debug_overlay_opacity_max	0.25	-	-	-	-	hidden archive
+panorama_debug_overlay_opacity_min	0.01	-	-	-	-	hidden archive
+panorama_debugger_theme	"Light"	-	-	-	-	clientdll archive
+panorama_disable_render_target_cache	true	0	-	-	-	developmentonly hidden defensive
+panorama_focus_world_panels	false	-	-	-	-	clientdll archive
+panorama_joystick_enabled	true	0	-	-	-	archive
+panorama_js_minidumps	false	1	-	-	-	developmentonly hidden defensive
+panorama_toggledebugger_mode	0	1	-	-	-	min: 0, max: 1, hidden archive
+password	""	-	-	-	-	archive dontrecord server_cannot_query snapshot_ignored
+pet_disable_test_mode	false	-	-	-	-	archive cheat
+phys_use_position_based_toi_test	-	1	-	-	-	-
+pitch_extra_mouse_sensitivity	-	1.0	-	-	-	-
+player0_using_joystick	false	-	-	-	-	archive
+player_botdifflast_s	"2"	-	-	-	-	clientdll archive release
+player_competitive_maplist_2v2_10_0_7B2B4F7	"mg_de_inferno,mg_de_nuke,mg_de_vertigo,mg_de_debris,mg_de_poseidon,mg_de_eldorado,mg_de_overpass,mg_de_cbble"	-	-	-	-	clientdll archive
+player_competitive_maplist_8_10_0_25074C46	"mg_de_dust2,mg_de_train,mg_de_ancient,mg_de_inferno,mg_de_nuke,mg_de_vertigo,mg_de_mirage,mg_cs_office,mg_cs_italy,mg_de_cache,mg_de_anubis,mg_lobby_mapveto,mg_de_overpass,mg_de_cbble"	-	-	-	-	clientdll archive
+player_nevershow_communityservermessage	"0"	-	-	-	-	clientdll archive per_user
+player_survival_list_10_0_303	"mg_dz_blacksite,mg_dz_sirocco,mg_dz_vineyard,mg_dz_ember"	-	-	-	-	clientdll archive
+player_teamplayedlast	3	-	-	-	-	clientdll archive per_user
+player_wargames_list2_10_0_0	""	-	-	-	-	clientdll archive
+r_add_views_in_pre_output	false	1	-	-	-	developmentonly clientdll defensive
+r_aoproxy_default_ambient_strength	1	0.2	-	-	-	developmentonly defensive
+r_aoproxy_default_light_cone_angles	[0.3, 0.3, 0.3, 1]	0.3 0.3 0.3 0.3	-	-	-	developmentonly defensive
+r_aoproxy_default_light_cone_strengths	[3, 8, 1, 4]	1.0 1.0 1.0 1.0	-	-	-	developmentonly defensive
+r_aoproxy_default_light_position_0	[0.816497, 0, 0.57735]	1.0 0.0 1.5	-	-	-	developmentonly defensive
+r_aoproxy_default_light_position_1	[-0.408248, 0.707107, 0.57735]	-1.0 0.0 1.5	-	-	-	developmentonly defensive
+r_aoproxy_default_light_position_2	[-0.408248, -0.707107, 0.57735]	0.0 1.0 1.5	-	-	-	developmentonly defensive
+r_aoproxy_default_light_position_3	[0, 0, 1]	0.0 -1.0 1.5	-	-	-	developmentonly defensive
+r_drawtracers_firstperson	true	-	-	-	-	clientdll archive release
+r_fullscreen_gamma	2.2	-	-	-	-	min: 1, max: 4, archive snapshot_ignored
+r_grass_alpha_test	0	1	-	-	-	developmentonly defensive
+r_grass_density_mode	0	1	-	-	-	developmentonly defensive
+r_grass_end_fade	3000	3900	-	-	-	developmentonly defensive
+r_grass_quality	2	3	-	-	-	developmentonly defensive
+r_grass_start_fade	2000	3000	-	-	-	developmentonly defensive
+r_icon_image_cache_to_disk	true	-	-	-	-	clientdll archive release
+r_particle_batch_collections	false	1	-	-	-	developmentonly
+r_player_visibility_mode	1	-	-	-	-	clientdll archive release
+r_show_build_info	true	-	-	-	-	clientdll archive release
+r_size_cull_threshold	0.8	0.33	-	-	-	developmentonly
+r_size_cull_threshold_fade	0	7.5	-	-	-	developmentonly
+r_skip_precache_validation_check	false	1	-	-	-	developmentonly defensive
+r_smooth_morph_normals	true	0	-	-	-	release
+r_spectator_flashbang_opacity	0.6	-	-	-	-	min: 0.2, max: 1, clientdll archive
+r_ssao_bias	0.5	2.5	-	-	-	developmentonly defensive
+r_ssao_radius	30	8	-	-	-	developmentonly defensive
+r_ssao_strength	1.2	3	-	-	-	developmentonly defensive
+rate	80000	786432	98304	1000000	-	archive userinfo
+rc_default_texture_encode_quality	0	2	-	-	-	min: 0, max: 0, developmentonly defensive
+rr_thenany_score_slop	0	-	-	-	-	gamedll archive cheat
+safezonex	1	-	-	-	-	min: 0, max: 1, clientdll archive
+safezoney	1	-	-	-	-	min: 0.8, max: 1, clientdll archive
+sc_stats_sections	"SCENE_STATS_FRAME|SCENE_STATS_GEOMETRY|SCENE_STATS_CULLING|SCENE_STATS_MATERIALS|SCENE_STATS_LIGHTING|SCENE_STATS_RAYTRACING|SCENE_STATS_INTERNALS"	-	-	-	-	enum: SceneStatsSections_t, developmentonly archive cheat enum_value
+sensitivity	1.25	-	-	-	-	min: 0.0001, max: 8, clientdll archive userinfo per_user
+sensitivity_y_scale	1	-	-	-	-	min: 0, max: 2, clientdll archive userinfo per_user
+sfm_orbitspeed	0.333	-	-	-	-	archive
+sfm_panspeed	0.1	-	-	-	-	archive
+sk_autoaim_mode	1	-	-	-	-	gamedll clientdll archive replicated
+skill	1	-	-	-	-	min: 1, max: 3, gamedll clientdll archive replicated per_user
+snd_autodetect_latency	true	-	-	-	-	archive snapshot_ignored
+snd_deathcamera_volume	0.16	-	-	-	-	min: 0, max: 1, clientdll archive release
+snd_deathcamera_volume_armsrace	0.16	-	-	-	-	min: 0, max: 1, clientdll archive release
+snd_deathcamera_volume_casual	0.16	-	-	-	-	min: 0, max: 1, clientdll archive release
+snd_deathcamera_volume_deathmatch	0.16	-	-	-	-	min: 0, max: 1, clientdll archive release
+snd_deathcamera_volume_rush	0.16	-	-	-	-	min: 0, max: 1, clientdll archive release
+snd_delay_sound_ms_max	250	40	-	-	-	min: 0, max: 250, developmentonly defensive
+snd_duckerattacktime	0.5	-	-	-	-	archive
+snd_duckerreleasetime	2.5	-	-	-	-	archive
+snd_duckerthreshold	0.15	-	-	-	-	archive
+snd_ducktovolume	0.55	-	-	-	-	archive
+snd_enable_imgui	false	-	-	-	-	developmentonly archive cheat menubar_item
+snd_eq_arms_race	-1	-	-	-	-	developmentonly clientdll archive
+snd_eq_casual	-1	-	-	-	-	developmentonly clientdll archive
+snd_eq_competitive	-1	-	-	-	-	developmentonly clientdll archive
+snd_eq_deathmatch	-1	-	-	-	-	developmentonly clientdll archive
+snd_eq_spectator	-1	-	-	-	-	developmentonly clientdll archive
+snd_eq_warmup	-1	-	-	-	-	developmentonly clientdll archive
+snd_event_browser_default_stack	"core_valve_default"	csgo_mega	-	-	-	developmentonly
+snd_event_browser_default_vsnd_field	"public.vsnd_files"	public.vsnd_files_track_01	-	-	-	developmentonly
+snd_event_browser_focus_events	false	-	-	-	-	developmentonly archive
+snd_gain	1	-	-	-	-	archive snapshot_ignored
+snd_gamevoicevolume	1	-	-	-	-	min: 0, max: 1, archive
+snd_gamevolume	1	-	-	-	-	min: 0, max: 1, archive snapshot_ignored
+snd_granulator_imgui	false	-	-	-	-	developmentonly archive cheat menubar_item
+snd_headphone_eq	0	-	-	-	-	clientdll archive clientcmd_can_execute
+snd_hrtf_distance_behind	0	50	-	-	-	developmentonly defensive
+snd_mapobjective_volume	0.04	-	-	-	-	min: 0, max: 1, clientdll archive release
+snd_mapobjective_volume_armsrace	0.01	-	-	-	-	min: 0, max: 1, clientdll archive release
+snd_mapobjective_volume_casual	0.01	-	-	-	-	min: 0, max: 1, clientdll archive release
+snd_mapobjective_volume_deathmatch	0.01	-	-	-	-	min: 0, max: 1, clientdll archive release
+snd_mapobjective_volume_rush	0.01	-	-	-	-	min: 0, max: 1, clientdll archive release
+snd_menumap_volume	1	-	-	-	-	min: 0, max: 1, clientdll archive release
+snd_menumusic_volume	0.04	-	-	-	-	min: 0, max: 1, clientdll archive release
+snd_menumusic_volume_armsrace	0.04	-	-	-	-	min: 0, max: 1, clientdll archive release
+snd_menumusic_volume_casual	0.04	-	-	-	-	min: 0, max: 1, clientdll archive release
+snd_menumusic_volume_deathmatch	0.04	-	-	-	-	min: 0, max: 1, clientdll archive release
+snd_menumusic_volume_rush	0.04	-	-	-	-	min: 0, max: 1, clientdll archive release
+snd_mixahead	0.001	-	-	-	-	archive snapshot_ignored
+snd_music_settings_mode	0	-	-	-	-	clientdll archive release
+snd_musicvolume	1	-	-	-	2	min: 0, max: 1, archive snapshot_ignored
+snd_mute_losefocus	true	-	-	-	-	archive snapshot_ignored
+snd_mute_mvp_music_live_players	false	-	-	-	-	clientdll archive release
+snd_mvp_volume	0.16	-	-	-	-	min: 0, max: 1, clientdll archive release
+snd_mvp_volume_armsrace	0.16	-	-	-	-	min: 0, max: 1, clientdll archive release
+snd_mvp_volume_casual	0.16	-	-	-	-	min: 0, max: 1, clientdll archive release
+snd_mvp_volume_deathmatch	0.16	-	-	-	-	min: 0, max: 1, clientdll archive release
+snd_mvp_volume_rush	0.16	-	-	-	-	min: 0, max: 1, clientdll archive release
+snd_roundaction_volume	0	-	-	-	-	min: 0, max: 1, clientdll archive release
+snd_roundaction_volume_armsrace	0	-	-	-	-	min: 0, max: 1, clientdll archive release
+snd_roundaction_volume_casual	0	-	-	-	-	min: 0, max: 1, clientdll archive release
+snd_roundaction_volume_deathmatch	0	-	-	-	-	min: 0, max: 1, clientdll archive release
+snd_roundaction_volume_rush	0.0064	-	-	-	-	min: 0, max: 1, clientdll archive release
+snd_roundend_volume	0.16	-	-	-	-	min: 0, max: 1, clientdll archive release
+snd_roundend_volume_armsrace	0.16	-	-	-	-	min: 0, max: 1, clientdll archive release
+snd_roundend_volume_casual	0.16	-	-	-	-	min: 0, max: 1, clientdll archive release
+snd_roundend_volume_deathmatch	0.16	-	-	-	-	min: 0, max: 1, clientdll archive release
+snd_roundend_volume_rush	0.16	-	-	-	-	min: 0, max: 1, clientdll archive release
+snd_roundstart_volume	0	-	-	-	-	min: 0, max: 1, clientdll archive release
+snd_roundstart_volume_armsrace	0.0225	-	-	-	-	min: 0, max: 1, clientdll archive release
+snd_roundstart_volume_casual	0.0225	-	-	-	-	min: 0, max: 1, clientdll archive release
+snd_roundstart_volume_deathmatch	0.0225	-	-	-	-	min: 0, max: 1, clientdll archive release
+snd_roundstart_volume_rush	0.0225	-	-	-	-	min: 0, max: 1, clientdll archive release
+snd_sos_tools_detailed_debugging	true	-	-	-	-	developmentonly archive
+snd_spatialize_lerp	0	-	-	-	-	archive release
+snd_steamaudio_baked_dimensions_probelookup_usealternate	false	1	-	-	-	developmentonly defensive
+snd_steamaudio_baked_occlusion_air_absorption_coefficient	0	0.006	-	-	-	developmentonly defensive
+snd_steamaudio_baked_occlusion_mode	0	6	-	-	-	cheat
+snd_steamaudio_baked_occlusion_pathing_exponent	0.1	0.2	-	-	-	cheat
+snd_steamaudio_baked_occlusion_probelookup_usealternate	false	1	-	-	-	developmentonly defensive
+snd_steamaudio_baked_occlusion_reflection_factor	1	10	-	-	-	cheat
+snd_steamaudio_baked_occlusion_reflection_regularization	0	1e-4	-	-	-	cheat
+snd_steamaudio_baked_occlusion_spatialfilter_mode	0	1	-	-	-	developmentonly defensive
+snd_steamaudio_baked_occlusion_spatialfilter_radius_factor	2	2.0	-	-	-	developmentonly defensive
+snd_steamaudio_custombake_occlusion_bidirectional	false	1	-	-	-	developmentonly defensive
+snd_steamaudio_custombake_occlusion_numsimulations	1	2	-	-	-	developmentonly defensive
+snd_steamaudio_debug_cover_navmesh_probe_size_scale	1	1.0	-	-	-	developmentonly defensive
+snd_steamaudio_default_hrtf_volume_gain	0	0.0	-	-	-	developmentonly
+snd_steamaudio_diagnostic_baked_occlusion_single_probe	-1	-1	-	-	-	developmentonly defensive
+snd_steamaudio_enabe_append_probes_to_cover_navmesh	true	1	-	-	-	developmentonly defensive
+snd_steamaudio_enable_custom_hrtf	false	0	-	-	-	developmentonly defensive
+snd_steamaudio_enable_pathing	false	1	-	-	-	cheat
+snd_steamaudio_enable_perspective_correction	false	1	-	-	-	archive release
+snd_steamaudio_hammer_probes_always_render	true	-	-	-	-	archive
+snd_steamaudio_load_dimensions_data	true	0	-	-	-	developmentonly defensive
+snd_steamaudio_load_materials_data	true	0	-	-	-	developmentonly defensive
+snd_steamaudio_load_occlusion_data	true	0	-	-	-	developmentonly defensive
+snd_steamaudio_load_pathing_data	true	0	-	-	-	developmentonly defensive
+snd_steamaudio_load_reverb_data	true	0	-	-	-	developmentonly defensive
+snd_steamaudio_max_hrtf_normalization_gain_db	6	6.0	-	-	-	developmentonly defensive
+snd_steamaudio_max_probes_customdata	4294967295	12000	-	-	-	developmentonly defensive
+snd_steamaudio_normalize_default_hrtf_volume	false	1	-	-	-	developmentonly
+snd_steamaudio_occlusionvisualization_sampleheight	1.5	1.5	-	-	-	developmentonly defensive
+snd_steamaudio_occlusionvisualization_sampleradius	4	4.0	-	-	-	developmentonly defensive
+snd_steamaudio_perspective_correction_factor	1	1.0	-	-	-	developmentonly defensive
+snd_steamaudio_source_pathing_debug	false	0	-	-	-	archive
+snd_steamaudio_use_soundblocking_shapes_only	false	0	-	-	-	developmentonly defensive
+snd_surf_volume_inair	0.5	-	-	-	-	clientdll archive release
+snd_surf_volume_map	0.3	-	-	-	-	clientdll archive release
+snd_surf_volume_slide	0.5	-	-	-	-	clientdll archive release
+snd_tensecondwarning_volume	0.04	-	-	-	-	min: 0, max: 1, clientdll archive release
+snd_tensecondwarning_volume_armsrace	0.01	-	-	-	-	min: 0, max: 1, clientdll archive release
+snd_tensecondwarning_volume_casual	0.01	-	-	-	-	min: 0, max: 1, clientdll archive release
+snd_tensecondwarning_volume_deathmatch	0.01	-	-	-	-	min: 0, max: 1, clientdll archive release
+snd_tensecondwarning_volume_rush	0.01	-	-	-	-	min: 0, max: 1, clientdll archive release
+snd_toolvolume	1	-	-	-	-	min: 0, max: 1, archive
+snd_use_baked_occlusion	0	0	-	-	-	replicated cheat release
+snd_voipvolume	1	-	-	-	-	min: 0, max: 2, archive snapshot_ignored
+snd_vol_arms_race	1	-	-	-	-	developmentonly clientdll archive
+snd_vol_casual	1	-	-	-	-	developmentonly clientdll archive
+snd_vol_competitive	1	-	-	-	-	developmentonly clientdll archive
+snd_vol_deathmatch	1	-	-	-	-	developmentonly clientdll archive
+snd_vol_per_game_mode	true	-	-	-	-	developmentonly clientdll archive
+snd_vol_spectator	1	-	-	-	-	developmentonly clientdll archive
+snd_vol_warmup	1	-	-	-	-	developmentonly clientdll archive
+sound_device_override	""	-	-	-	-	archive release
+speaker_config	-1	-1	-1	-1	-	archive
+spec_autodirector	true	false	-	-	-	clientdll clientcmd_can_execute
+spec_centerchasecam	false	-	-	-	-	clientdll archive
+spec_replay_autostart	true	-	-	-	-	clientdll archive
+spec_replay_enable	0	-	0	0	-	replicated release commandline_enforced
+spec_show_xray	1	-	-	-	-	clientdll archive release
+spec_usenumberkeys_nobinds	true	-	-	-	-	clientdll archive
+splitscreen_mode	0	-	-	-	-	archive cheat
+sv_log_onefile	false	-	-	-	-	archive release
+sv_logbans	false	-	-	-	-	archive release
+sv_logecho	true	-	-	-	-	archive release
+sv_logfile	false	-	-	-	-	archive release
+sv_logflush	false	-	-	-	-	archive release
+sv_logsdir	"logs"	-	-	-	-	archive release
+sv_long_frame_ms	0	15	-	-	-	developmentonly defensive
+sv_maxunlag	1	0.200	-	-	-	min: 0, max: 1, gamedll clientdll replicated release
+sv_minrate	5000	98304	-	-	-	min: 0, max: 1000000, replicated release
+sv_noclipaccelerate	5	-	-	-	-	gamedll clientdll archive notify replicated
+sv_noclipfriction	4	-	-	-	-	gamedll clientdll archive notify replicated
+sv_noclipspeed	1200	-	-	-	-	gamedll clientdll archive notify replicated
+sv_noclipspeedscaleonshift	0.5	-	-	-	-	gamedll clientdll archive notify replicated
+sv_parallel_checktransmit	0	2	-	-	-	gamedll release
+sv_pause_on_console_open	false	-	-	-	-	archive
+sv_skyname	"sky_urb01"	-	-	-	-	gamedll clientdll archive replicated
+sv_specaccelerate	5	-	-	-	-	gamedll clientdll archive notify replicated
+sv_specnoclip	true	-	-	-	-	gamedll clientdll archive notify replicated
+sv_specspeed	1200	-	-	-	-	gamedll clientdll archive notify replicated
+sv_unlockedchapters	1	-	-	-	-	archive
+sv_unpause_on_console_close	false	-	-	-	-	archive
+sv_usercmd_execute_warning_ms	5	-	-	-	-	gamedll archive
+sv_voiceenable	true	-	-	-	-	archive notify release
+trusted_launch	0	-	-	-	-	clientdll archive
+tv_nochat	false	-	-	-	-	archive userinfo
+tv_relay_secret_code	true	0	-	-	-	developmentonly defensive
+tv_secret_code	true	0	-	-	-	developmentonly defensive
+tv_update_hibernation_enabled	true	0	-	-	-	developmentonly defensive
+ui_deepstats_radio_heat_figurine	"0"	-	-	-	-	clientdll archive release
+ui_deepstats_radio_heat_tab	"0"	-	-	-	-	clientdll archive release
+ui_deepstats_radio_heat_team	"0"	-	-	-	-	clientdll archive release
+ui_deepstats_toplevel_mode	"0"	-	-	-	-	clientdll archive release
+ui_inspect_bkgnd_map_C2AEBB5E	"warehouse"	-	-	-	-	clientdll archive release
+ui_inventorysettings_recently_acknowledged	""	-	-	-	-	clientdll archive release
+ui_mainmenu_bkgnd_movie_C2AEBB5E	"de_cache"	-	-	-	-	clientdll archive release
+ui_nearbylobbies_filter3	"competitive"	-	-	-	-	clientdll archive release
+ui_news_last_read_link	""	-	-	-	-	clientdll archive release
+ui_news_last_read_link2	""	-	-	-	-	clientdll archive release
+ui_notification_tb_snooze	""	-	-	-	-	clientdll archive release
+ui_playsettings_custom_preset	""	-	-	-	-	clientdll archive release
+ui_playsettings_directchallengekey	""	-	-	-	-	clientdll archive release
+ui_playsettings_flags_listen_casual	"0"	-	-	-	-	clientdll archive release
+ui_playsettings_flags_listen_competitive	"16"	-	-	-	-	clientdll archive release
+ui_playsettings_flags_listen_cooperative	"0"	-	-	-	-	clientdll archive release
+ui_playsettings_flags_listen_deathmatch	"32"	-	-	-	-	clientdll archive release
+ui_playsettings_flags_listen_retakes	"0"	-	-	-	-	clientdll archive release
+ui_playsettings_flags_listen_rush	"0"	-	-	-	-	clientdll archive release
+ui_playsettings_flags_listen_scrimcomp2v2	"0"	-	-	-	-	clientdll archive release
+ui_playsettings_flags_listen_skirmish	"0"	-	-	-	-	clientdll archive release
+ui_playsettings_flags_listen_survival	"0"	-	-	-	-	clientdll archive release
+ui_playsettings_flags_official_casual	"0"	-	-	-	-	clientdll archive release
+ui_playsettings_flags_official_competitive	"16"	-	-	-	-	clientdll archive release
+ui_playsettings_flags_official_cooperative	"0"	-	-	-	-	clientdll archive release
+ui_playsettings_flags_official_deathmatch	"32"	-	-	-	-	clientdll archive release
+ui_playsettings_flags_official_retakes	"0"	-	-	-	-	clientdll archive release
+ui_playsettings_flags_official_rush	"0"	-	-	-	-	clientdll archive release
+ui_playsettings_flags_official_scrimcomp2v2	"0"	-	-	-	-	clientdll archive release
+ui_playsettings_flags_official_skirmish	"0"	-	-	-	-	clientdll archive release
+ui_playsettings_flags_official_survival	"0"	-	-	-	-	clientdll archive release
+ui_playsettings_listen_annotations	"0"	-	-	-	-	clientdll archive release
+ui_playsettings_listen_grenades	"0"	-	-	-	-	clientdll archive release
+ui_playsettings_listen_infammo	"0"	-	-	-	-	clientdll archive release
+ui_playsettings_listen_infwarmup	"0"	-	-	-	-	clientdll archive release
+ui_playsettings_maps_listen_casual	"mg_de_dust2"	-	-	-	-	clientdll archive release
+ui_playsettings_maps_listen_competitive	"mg_de_dust2"	-	-	-	-	clientdll archive release
+ui_playsettings_maps_listen_deathmatch	"mg_de_dust2"	-	-	-	-	clientdll archive release
+ui_playsettings_maps_listen_gungameprogressive	"mg_ar_baggage"	-	-	-	-	clientdll archive release
+ui_playsettings_maps_listen_retakes	"mg_de_dust2"	-	-	-	-	clientdll archive release
+ui_playsettings_maps_listen_rush	"mg_rush_001"	-	-	-	-	clientdll archive release
+ui_playsettings_maps_listen_scrimcomp2v2	"mg_de_inferno"	-	-	-	-	clientdll archive release
+ui_playsettings_maps_official_casual	"mg_casualalpha"	-	-	-	-	clientdll archive release
+ui_playsettings_maps_official_deathmatch	"mg_casualalpha"	-	-	-	-	clientdll archive release
+ui_playsettings_maps_official_gungameprogressive	"mg_armsrace"	-	-	-	-	clientdll archive release
+ui_playsettings_maps_official_retakes	"mg_casualalpha"	-	-	-	-	clientdll archive release
+ui_playsettings_maps_official_rush	"mg_rush_001"	-	-	-	-	clientdll archive release
+ui_playsettings_maps_workshop	""	-	-	-	-	clientdll archive release
+ui_playsettings_mode_listen	"deathmatch"	-	-	-	-	clientdll archive release
+ui_playsettings_mode_official_v20	"deathmatch"	-	-	-	-	clientdll archive release
+ui_playsettings_survival_solo	"0"	-	-	-	-	clientdll archive release
+ui_playsettings_warmup_map_name	"de_mirage"	-	-	-	-	clientdll archive release
+ui_popup_weaponupdate_version	"0"	-	-	-	-	clientdll archive release
+ui_setting_advertiseforhire_auto	1	-	-	-	-	clientdll archive release
+ui_setting_advertiseforhire_auto_last	"/competitive"	-	-	-	-	clientdll archive release
+ui_show_subscription_alert	"0"	-	-	-	-	clientdll archive release
+ui_show_unlock_competitive_alert	""	-	-	-	-	clientdll archive release
+ui_steam_overlay_notification_position	"bottomleft"	-	-	-	-	clientdll archive
+ui_steam_overlay_notification_position_horz	0	-	-	-	-	min: 0, max: 100, clientdll archive
+ui_steam_overlay_notification_position_vert	0	-	-	-	-	min: 0, max: 100, clientdll archive
+ui_vanitysetting_loadoutslot_ct	""	-	-	-	-	clientdll archive release
+ui_vanitysetting_loadoutslot_t	""	-	-	-	-	clientdll archive release
+ui_vanitysetting_team	""	-	-	-	-	clientdll archive release
+viewmodel_fov	60	-	-	-	-	min: 60, max: 68, clientdll archive userinfo per_user
+viewmodel_offset_x	1	-	-	-	-	min: -2, max: 2.5, clientdll archive userinfo per_user
+viewmodel_offset_y	1	-	-	-	-	min: -2, max: 2, clientdll archive userinfo per_user
+viewmodel_offset_z	-1	-	-	-	-	min: -2, max: 2, clientdll archive userinfo per_user
+viewmodel_presetpos	1	-	-	-	-	clientdll archive
+violence_ablood	true	-	-	-	-	archive
+violence_agibs	true	-	-	-	-	archive
+violence_hblood	true	-	-	-	-	archive
+violence_hgibs	true	-	-	-	-	archive
+voice_always_sample_mic	false	-	-	-	-	archive
+voice_device_override	""	-	-	-	-	archive release
+voice_in_process	false	1	-	-	-	developmentonly defensive
+voice_modenable	true	-	-	-	-	clientdll archive release clientcmd_can_execute
+voice_threshold	-120	-	-	-	2	clientdll archive
+voice_vox	0	-	-	-	-	clientdll archive per_user
+voice_webrtc_aec	true	-	-	-	-	archive
+voice_webrtc_agc	true	-	-	-	-	archive
+voice_webrtc_apm	false	-	-	-	-	archive
+voice_webrtc_fixed_gain_db	0	-	-	-	-	min: 0, max: 50, archive
+voice_webrtc_hpf	true	-	-	-	-	archive
+voice_webrtc_ns	true	-	-	-	-	archive
+voice_webrtc_ns_level	2	-	-	-	-	min: 0, max: 3, archive
+volume	1	-	-	-	-	min: 0, max: 1, archive
+weapon_accuracy_logging	false	-	-	-	-	developmentonly gamedll clientdll archive replicated
+zoom_sensitivity_ratio	1	-	-	-	-	min: 0.01, max: 3, clientdll archive per_user

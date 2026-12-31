@@ -1,9 +1,16 @@
 # Lega Client Agent Guide
 
 Lega Client maintains portable game configurations, scripts and client-side modifications.
-The [L4D2 game directory](l4d2/game/) mirrors the root of a Left 4 Dead 2 installation.
+
+## Counter-Strike 2
+
+Follow the [first-launch guide](docs/cs2/first-launch.md) to verify the build and refresh the
+[references](cs2/reference/). Reserve `cs2/game/` for portable settings under the installation's
+`game/` directory. Keep Steam account files and hardware-specific settings out of Git.
 
 ## Left 4 Dead 2
+
+The [L4D2 game directory](l4d2/game/) mirrors the root of a Left 4 Dead 2 installation.
 
 - [Windows launcher](docs/l4d2/launch.md) covers installation, symbolic links and startup order.
 - [Client profile](docs/l4d2/profile.md) explains the settings and in-game reset.
