@@ -29,8 +29,10 @@ The profile runs `exec lega/private.cfg` on every load. Keep local settings such
 in `l4d2/game/left4dead2/cfg/lega/private.cfg`. [Git ignores this file](../../.gitignore).
 With a standalone copy, create it in the installed `lega` directory.
 
-Keep [Steam Cloud](https://partner.steamgames.com/doc/features/cloud) disabled for L4D2 to prevent
-an older saved configuration from syncing back before the profile loads.
+You can leave [Steam Cloud](https://partner.steamgames.com/doc/features/cloud) enabled for normal play.
+When you use `launch.cmd` or its shortcut, the [profile](profile.md) reapplies its settings and
+bindings even if Steam restores an older `config.cfg`. Disable Cloud in both Steam and L4D2
+when [rebuilding a clean configuration](recovery.md#isolate-the-previous-configuration).
 
 ## Why launch the game directly?
 
