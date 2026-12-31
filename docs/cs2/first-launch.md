@@ -31,12 +31,19 @@ you exited.
 Once the game closes, keep Cloud off and save the entire account-specific `730` directory privately
 before relaunching. Compare the build and installed files with the pre-launch snapshot.
 If the build changed, keep the snapshots separate. Check `local\cfg` for `cs2_machine_convars.vcfg`,
-`cs2_user_convars_*.vcfg`, `cs2_user_keys_*.vcfg` and `cs2_video.txt`. Preserve any `remote` files too.
+`cs2_user_convars_*.vcfg` and `cs2_user_keys_*.vcfg`. Preserve any `remote` files too.
 A missing entry in a saved file alone cannot establish the active value or binding.
+
+The hardware-specific `local\cfg\cs2_video.txt` may be missing after the first session. If it
+appears later, save a separate private copy before changing video settings.
 
 On a later launch, use the [client console](https://raw.githubusercontent.com/SteamTracking/GameTracking-CS2/980913a311f4f425dc4fdd2f01571d135aa04472/DumpSource2/commands.txt)
 to list active bindings with `key_listboundkeys` and variables that differ from their defaults
 with `differences`. Keep these observations separate from the untouched first session.
+
+After verifying the `730` backup and recording any other defaults you need, close CS2. You can
+then turn Steam Cloud back on under **Counter-Strike 2 → Properties → General**. If Steam reports
+a sync conflict, match the timestamps to the session you want to keep before choosing a copy.
 
 ## Reference files
 
@@ -55,4 +62,4 @@ to the same revision as the dump. Keep reference files outside the game's search
   before using either as a reset value.
 - [Video presets](../../cs2/reference/video-defaults.tsv) compare the four `cfg/video_defaults_*.txt`
   files in `csgo\pak01_dir.vpk` by setting name. The archive's `cfg/video_version.txt` identifies
-  version 17. Keep the hardware-specific `cs2_video.txt` from the first session separate.
+  version 17.
